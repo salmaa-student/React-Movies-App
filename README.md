@@ -25,22 +25,22 @@ Elle permet aux utilisateurs de s'authentifier et de découvrir une collection d
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/d7363a3b-1953-41a8-8223-279a2add9a62" width="500" alt="Screenshot 1"><br><b>Screenshot 1</b>
+      <img src="https://github.com/user-attachments/assets/d7363a3b-1953-41a8-8223-279a2add9a62" width="500" alt="Screenshot 1"><br><b>Screen1-login</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/12d8b4ad-7686-406f-8df3-6eeab91a17b8" width="500" alt="Screenshot 2"><br><b>Screenshot 2</b>
+      <img src="https://github.com/user-attachments/assets/12d8b4ad-7686-406f-8df3-6eeab91a17b8" width="500" alt="Screenshot 2"><br><b>Screen2-login</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/487d50ed-9d6e-4abc-a597-32a723d3fd8b" width="500" alt="Screenshot 3"><br><b>Screenshot 3</b>
+      <img src="https://github.com/user-attachments/assets/487d50ed-9d6e-4abc-a597-32a723d3fd8b" width="500" alt="Screenshot 3"><br><b>Screen3-login</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/509c6eb0-c0f3-48e8-9fec-dfd24361c649" width="500" alt="Screenshot 4"><br><b>Screenshot 4</b>
+      <img src="https://github.com/user-attachments/assets/509c6eb0-c0f3-48e8-9fec-dfd24361c649" width="500" alt="Screenshot 4"><br><b>Screen4-cartes-movies</b>
     </td>
   </tr>
 </table>
