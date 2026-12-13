@@ -15,6 +15,12 @@ Elle permet aux utilisateurs de s'authentifier et de découvrir une collection d
 - **Style :** CSS
 - **API :** TMDB (The Movie Database)
 
+ 🚀 Comment tester l'application
+1. Téléchargez le projet (Download ZIP).
+2. Ouvrez le dossier dans VS Code.
+3. Tapez `npm install` dans le terminal.
+4. Tapez `npm start` pour lancer l'application.
+
 ## 📸 Screenshots
 
 <table>
