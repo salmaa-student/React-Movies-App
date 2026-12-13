@@ -11,17 +11,12 @@ Elle permet aux utilisateurs de s'authentifier et de découvrir une collection d
 
 ## 🛠️ Technologies utilisées
 - **Framework :** React.js
-- **Langage :** JavaScript (ES6)
-- **Style :** CSS3
+- **Langage :** JavaScript 
+- **Style :** CSS
 - **API :** TMDB (The Movie Database)
-
-## 🚀 Démo en ligne
-*(Ila drti l'déploiement b Vercel, 7et l'link hna)*
-[Cliquez ici pour tester l'application](#) 
 
 ## 📸 Screenshots
 
-*Voici quelques captures d'écran de l'application :*
 <table>
   <tr>
     <td align="center">
